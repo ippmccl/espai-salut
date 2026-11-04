@@ -190,7 +190,7 @@ function initContactForm() {
   const honeypot  = form.querySelector('.form-honeypot input');
   const msgOk     = $('#form-success');
 
-  // Mostrar missatge d'èxit si tornem de FormSubmit.co amb ?enviat=1
+  // Compatibilitat: missatge d'èxit si la URL porta ?enviat=1
   if (window.location.search.includes('enviat=1') && msgOk) {
     msgOk.style.display = 'block';
     msgOk.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -257,12 +257,38 @@ function initContactForm() {
 
     if (!valid) { e.preventDefault(); return; }
 
-    // Validació OK → deixem que el formulari s'enviï naturaalment a FormSubmit.co
+    // Validació OK → enviament a Google Forms (en segon pla) i missatge a la pàgina
+    e.preventDefault();
     const submitBtn = form.querySelector('[type="submit"]');
+    const btnText = submitBtn ? submitBtn.textContent : '';
     if (submitBtn) {
       submitBtn.disabled = true;
       submitBtn.textContent = L('Enviant…', 'Enviando…');
     }
+    const msgErr = $('#form-error');
+    const val = (n) => { const f = form.querySelector('[name="' + n + '"]'); if (!f) return ''; if (f.tagName === 'SELECT') { const o = f.options[f.selectedIndex]; return o && o.value ? o.text.trim() : ''; } return f.value.trim(); };
+    const G = {
+      'entry.830151343':  [val('nom'), val('cognoms')].filter(Boolean).join(' '),
+      'entry.2113352090': val('email'),
+      'entry.127997661':  val('telefon'),
+      'entry.2146950288': val('motiu'),
+      'entry.1058517094': val('modalitat'),
+      'entry.1636993921': val('missatge'),
+      'entry.122715493':  L('Sí, acceptada (web CA) ', 'Sí, aceptada (web ES) ') + new Date().toLocaleString('es-ES')
+    };
+    const body = new URLSearchParams(G);
+    fetch(form.action, { method: 'POST', mode: 'no-cors', body: body })
+      .then(() => {
+        form.reset();
+        form.style.display = 'none';
+        if (msgErr) msgErr.style.display = 'none';
+        if (msgOk) { msgOk.style.display = 'block'; msgOk.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        if (typeof gtag === 'function') gtag('event', 'generate_lead', { form: 'contacte' });
+      })
+      .catch(() => {
+        if (msgErr) { msgErr.style.display = 'block'; msgErr.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+        if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = btnText; }
+      });
   });
 }
 
