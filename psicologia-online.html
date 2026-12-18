@@ -33,53 +33,63 @@
 
   <!-- JSON-LD Schema -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "MedicalTherapy",
-        "@id": "https://www.espaisalutrubi.es/psicologia-online#therapy",
-        "name": "Psicologia Online",
-        "alternateName": "Teràpia Psicològica per Videotrucada",
-        "description": "Sessions de psicologia i teràpia psicològica per videotrucada amb psicòloga sanitària col·legiada. Efectiva, segura i flexible.",
-        "url": "https://www.espaisalutrubi.es/psicologia-online",
-        "availableChannel": {
-          "@type": "ServiceChannel",
-          "serviceType": "Online",
-          "serviceUrl": "https://www.espaisalutrubi.es/contacto"
-        },
-        "provider": {
-          "@type": "Psychologist",
-          "@id": "https://www.espaisalutrubi.es/sobre-mi#person",
-          "name": "María del Carmen Cabello León",
-          "honorificPrefix": "Dra.",
-          "credential": "Psicòloga General Sanitària, COPC 27366"
-        },
-        "medicineSystem": "https://schema.org/WesternConventional",
-        "recognizingAuthority": {
-          "@type": "Organization",
-          "name": "Col·legi Oficial de Psicologia de Catalunya",
-          "url": "https://www.copc.cat"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MedicalTherapy",
+      "@id": "https://www.espaisalutrubi.es/psicologia-online#therapy",
+      "name": "Psicologia Online",
+      "alternateName": "Teràpia Psicològica per Videotrucada",
+      "description": "Sessions de psicologia i teràpia psicològica per videotrucada amb psicòloga sanitària col·legiada. Efectiva, segura i flexible.",
+      "url": "https://www.espaisalutrubi.es/psicologia-online",
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "serviceType": "Online",
+        "serviceUrl": "https://www.espaisalutrubi.es/contacto"
       },
-      {
-        "@type": "WebPage",
-        "@id": "https://www.espaisalutrubi.es/psicologia-online#webpage",
-        "url": "https://www.espaisalutrubi.es/psicologia-online",
-        "name": "Psicologia Online | Teràpia Psicològica a Distància | ESPAI SALUT",
-        "description": "Teràpia psicològica online amb psicòloga sanitària col·legiada. Sessions per videotrucada, confidencials i flexibles.",
-        "inLanguage": "ca",
-        "breadcrumb": {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Inici", "item": "https://www.espaisalutrubi.es"},
-            {"@type": "ListItem", "position": 2, "name": "Psicologia Online", "item": "https://www.espaisalutrubi.es/psicologia-online"}
-          ]
-        }
+      "provider": {
+        "@type": "Psychologist",
+        "@id": "https://www.espaisalutrubi.es/sobre-mi#person",
+        "name": "María del Carmen Cabello León",
+        "honorificPrefix": "Dra.",
+        "credential": "Psicòloga General Sanitària, COPC 27366"
+      },
+      "medicineSystem": "https://schema.org/WesternConventional",
+      "recognizingAuthority": {
+        "@type": "Organization",
+        "name": "Col·legi Oficial de Psicologia de Catalunya",
+        "url": "https://www.copc.cat"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.espaisalutrubi.es/psicologia-online#webpage",
+      "url": "https://www.espaisalutrubi.es/psicologia-online",
+      "name": "Psicologia Online | Teràpia Psicològica a Distància | ESPAI SALUT",
+      "description": "Teràpia psicològica online amb psicòloga sanitària col·legiada. Sessions per videotrucada, confidencials i flexibles.",
+      "inLanguage": "ca",
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Inici",
+            "item": "https://www.espaisalutrubi.es"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Psicologia Online",
+            "item": "https://www.espaisalutrubi.es/psicologia-online"
+          }
+        ]
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main" class="skip-link">Saltar al contingut principal</a>
