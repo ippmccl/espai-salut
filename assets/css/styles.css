@@ -2908,6 +2908,7 @@ img[loading="lazy"] {
 .blog-card__color-bar--neuro     { background: #3d7a82; }
 .blog-card__color-bar--gran      { background: #8fbfc4; }
 .blog-card__color-bar--actualitat { background: #b8d8db; }
+.blog-card__color-bar--adults     { background: #3A7CA5; }
 
 .blog-card__body {
   padding: var(--space-6);
@@ -4325,3 +4326,67 @@ input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(var(--col
 /* Botons grans una mica més petits a tot el web (2026-10-19) */
 .btn--lg { font-size: .9375rem; padding: .8rem 1.8rem; }
 .page-hero__actions .btn--lg { font-size: .875rem; padding: .7rem 1.5rem; }
+
+/* ================================================
+   Artículos: texto justificado, recursos y referencias
+   ================================================ */
+.article-body--justify p {
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+}
+
+.article-resources {
+  margin-top: var(--space-12);
+  padding: var(--space-8);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.article-resources h2 {
+  margin-top: 0;
+}
+
+.article-body .article-resources__list {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.article-resources__list li {
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--color-border-light);
+  margin: 0;
+}
+
+.article-resources__list a {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: var(--space-1);
+}
+
+.article-resources__list a::after {
+  content: " ↗";
+}
+
+.article-resources__list span {
+  display: block;
+  color: var(--color-text-light);
+}
+
+.article-references h2 {
+  font-size: var(--text-2xl);
+}
+
+.article-body .article-references li {
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+  color: var(--color-text-light);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 640px) {
+  .article-resources { padding: var(--space-5); }
+}
