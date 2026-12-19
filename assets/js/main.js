@@ -405,6 +405,30 @@ function initContactTracking() {
 }
 
 /* ================================================
+   MAPA: només es carrega quan l'usuari ho demana
+   ================================================ */
+function initMap() {
+  $$('[data-map-src]').forEach(link => {
+    link.setAttribute('role', 'button');
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const frame = document.createElement('iframe');
+      frame.src = link.dataset.mapSrc;
+      frame.title = link.dataset.mapTitle;
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'no-referrer-when-downgrade';
+      const box = link.parentElement;
+      box.classList.remove('map-embed--ask');
+      box.replaceChildren(frame);
+      frame.focus();
+    });
+    link.addEventListener('keydown', e => {
+      if (e.key === ' ') { e.preventDefault(); link.click(); }
+    });
+  });
+}
+
+/* ================================================
    ANIMACIÓ EN SCROLL (Intersection Observer)
    ================================================ */
 function initScrollAnimations() {
@@ -512,6 +536,7 @@ function initAll() {
   initCookieBanner();
   initWhatsApp();
   initContactTracking();
+  initMap();
 }
 
 // Funciona tant amb defer com sense

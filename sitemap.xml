@@ -116,7 +116,7 @@
     <loc>https://www.espaisalutrubi.es/contacto.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/contacto.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/contacto.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -151,7 +151,7 @@
     <loc>https://www.espaisalutrubi.es/es/contacto.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/contacto.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/contacto.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -165,14 +165,14 @@
     <loc>https://www.espaisalutrubi.es/es/neuropsicologia-rubi.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/neuropsicologia-rubi.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/neuropsicologia-rubi.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.espaisalutrubi.es/es/preguntas-frecuentes.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/faq.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/preguntas-frecuentes.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -214,7 +214,7 @@
     <loc>https://www.espaisalutrubi.es/es/servicios/neuropsicologia.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/neuropsicologia.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/neuropsicologia.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -263,7 +263,7 @@
     <loc>https://www.espaisalutrubi.es/faq.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/faq.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/preguntas-frecuentes.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -277,7 +277,7 @@
     <loc>https://www.espaisalutrubi.es/neuropsicologia-rubi.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/neuropsicologia-rubi.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/neuropsicologia-rubi.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -319,7 +319,7 @@
     <loc>https://www.espaisalutrubi.es/servicios/neuropsicologia.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/neuropsicologia.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/neuropsicologia.html"/>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -363,5 +363,33 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/sobre-mi.html"/>
     <lastmod>2026-10-18</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.espaisalutrubi.es/avaluacio-tea-rubi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/avaluacio-tea-rubi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/evaluacion-tea-rubi.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.espaisalutrubi.es/es/evaluacion-tea-rubi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/avaluacio-tea-rubi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/evaluacion-tea-rubi.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.espaisalutrubi.es/avaluacio-tdah-rubi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/avaluacio-tdah-rubi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/evaluacion-tdah-rubi.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.espaisalutrubi.es/es/evaluacion-tdah-rubi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/avaluacio-tdah-rubi.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/evaluacion-tdah-rubi.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <priority>0.9</priority>
   </url>
 </urlset>
