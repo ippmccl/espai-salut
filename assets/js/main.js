@@ -391,6 +391,20 @@ function initWhatsApp() {
 }
 
 /* ================================================
+   MESURA DE CONTACTES (només amb cookies analítiques acceptades)
+   ================================================ */
+function initContactTracking() {
+  document.addEventListener('click', e => {
+    if (typeof window.gtag !== 'function') return;
+    const link = e.target.closest('a');
+    if (!link) return;
+    const name = link.matches('[data-whatsapp]') ? 'contact_whatsapp'
+      : (link.getAttribute('href') || '').startsWith('tel:') ? 'contact_phone' : null;
+    if (name) window.gtag('event', name, { page_path: location.pathname, transport_type: 'beacon' });
+  });
+}
+
+/* ================================================
    ANIMACIÓ EN SCROLL (Intersection Observer)
    ================================================ */
 function initScrollAnimations() {
@@ -497,6 +511,7 @@ function initAll() {
   initContactForm();
   initCookieBanner();
   initWhatsApp();
+  initContactTracking();
 }
 
 // Funciona tant amb defer com sense
