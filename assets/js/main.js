@@ -321,59 +321,109 @@ function loadGA4() {
 }
 
 function applyCookiePrefs(prefs) {
+  window['ga-disable-' + GA_ID] = !prefs.analytics;
   if (prefs.analytics) {
     loadGA4();
+    return;
   }
+  // Sense consentiment (o si es retira): s'esborren les cookies d'analítica
+  document.cookie.split(';').map(c => c.split('=')[0].trim()).filter(n => /^_g(a|id)/.test(n)).forEach(n => {
+    ['', location.hostname, '.' + location.hostname.replace(/^www\./, '')].forEach(d => {
+      document.cookie = n + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+    });
+  });
+}
+
+// Avís i panell de cookies: un sol text per a totes les pàgines
+function buildCookieUI() {
+  const policy = L('/politica-cookies.html', '/es/politica-cookies.html');
+  const category = (name, desc, input) => `
+      <div class="cookie-category"><div class="cookie-category__header"><span class="cookie-category__name">${name}</span><label class="toggle"><input type="checkbox" aria-label="${name}" ${input}><span class="toggle__slider"></span></label></div><p class="cookie-category__desc">${desc}</p></div>`;
+  document.body.insertAdjacentHTML('beforeend', `
+  <div id="cookie-banner" class="cookie-banner" role="region" aria-label="${L('Avís de cookies', 'Aviso de cookies')}" style="visibility:hidden">
+    <div class="cookie-banner__inner">
+      <div class="cookie-banner__text">
+        <p>${L('Fem servir cookies pròpies i de tercers per millorar la teva experiència i per a finalitats analítiques, sempre amb el teu consentiment. Pots acceptar-les totes, rebutjar les opcionals o configurar les teves preferències.', 'Utilizamos cookies propias y de terceros para mejorar tu experiencia y con fines analíticos, siempre con tu consentimiento. Puedes aceptarlas todas, rechazar las opcionales o configurar tus preferencias.')} <a href="${policy}">Política de cookies</a></p>
+      </div>
+      <div class="cookie-banner__actions">
+        <button type="button" id="cookie-accept-all" class="btn btn--primary">${L('Acceptar totes', 'Aceptar todas')}</button>
+        <button type="button" id="cookie-reject" class="btn btn--primary">${L('Rebutjar opcionals', 'Rechazar opcionales')}</button>
+        <button type="button" id="cookie-configure" class="btn btn--secondary">Configurar</button>
+      </div>
+    </div>
+  </div>
+  <div id="cookie-modal" class="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cookie-modal-title">
+    <div class="cookie-modal__box">
+      <h3 id="cookie-modal-title">${L('Configuració de cookies', 'Configuración de cookies')}</h3>${
+        category(L('Cookies necessàries', 'Cookies necesarias'), L('Imprescindibles per al funcionament bàsic del lloc web. No es poden desactivar.', 'Imprescindibles para el funcionamiento básico del sitio web. No se pueden desactivar.'), 'checked disabled')}${
+        category(L('Cookies analítiques', 'Cookies analíticas'), L('Ens ajuden a entendre com interactues amb el lloc web (Google Analytics amb IP anonimitzada).', 'Nos ayudan a entender cómo interactúas con el sitio web (Google Analytics con IP anonimizada).'), 'id="cookie-toggle-analytics"')}
+      <div style="display:flex; gap:1rem; margin-top:1.5rem; flex-wrap:wrap;">
+        <button type="button" id="cookie-save-prefs" class="btn btn--primary">${L('Guardar preferències', 'Guardar preferencias')}</button>
+        <button type="button" id="cookie-modal-close" class="btn btn--secondary">${L('Tancar', 'Cerrar')}</button>
+      </div>
+    </div>
+  </div>`);
 }
 
 function initCookieBanner() {
-  const banner      = $('#cookie-banner');
-  const modal       = $('#cookie-modal');
-  if (!banner) return;
+  buildCookieUI();
+  const banner = $('#cookie-banner');
+  const modal  = $('#cookie-modal');
+  const toggle = $('#cookie-toggle-analytics');
+  let opener = null;
+
+  const waFloat = v => $$('.whatsapp-float').forEach(e => { e.style.visibility = v; });
+  const showBanner = () => { waFloat('hidden'); banner.style.visibility = 'visible'; banner.classList.add('visible'); };
+  const hideBanner = () => { waFloat(''); banner.classList.remove('visible'); banner.style.visibility = 'hidden'; };
+  const openModal = from => {
+    opener = from || null;
+    toggle.checked = !!getCookieConsent()?.analytics;
+    hideBanner();
+    modal.classList.add('open');
+    setTimeout(() => toggle.focus(), 50);
+  };
+  const closeModal = () => {
+    modal.classList.remove('open');
+    if (!getCookieConsent()) showBanner();
+    opener?.focus();
+  };
+  const save = analytics => {
+    const prefs = { necessary: true, analytics, marketing: false };
+    setCookieConsent(prefs);
+    applyCookiePrefs(prefs);
+    hideBanner();
+    closeModal();
+  };
 
   const consent = getCookieConsent();
-  if (!consent) {
-    setTimeout(() => banner.classList.add('visible'), 1200);
-  } else {
-    applyCookiePrefs(consent);
+  if (consent) applyCookiePrefs(consent);
+  else setTimeout(() => { if (!getCookieConsent() && !modal.classList.contains('open')) showBanner(); }, 1200);
+
+  $('#cookie-accept-all').addEventListener('click', () => save(true));
+  $('#cookie-reject').addEventListener('click', () => save(false));
+  $('#cookie-configure').addEventListener('click', () => openModal());
+  $('#cookie-save-prefs').addEventListener('click', () => save(toggle.checked));
+  $('#cookie-modal-close').addEventListener('click', closeModal);
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  // Enllaç permanent al peu per canviar d'opinió, i botó de la política de cookies
+  const link = $$('footer a[href$="politica-cookies.html"]').pop();
+  if (link) {
+    const wrap = link.parentElement.matches('li') ? link.parentElement : link;
+    const copy = wrap.cloneNode(true);
+    const a = copy.matches('a') ? copy : $('a', copy);
+    a.href = '#';
+    a.id = 'cookie-settings-link';
+    a.setAttribute('role', 'button');
+    a.textContent = L('Configuració de cookies', 'Configuración de cookies');
+    a.addEventListener('click', e => { e.preventDefault(); e.stopPropagation(); openModal(a); });
+    wrap.after(' ', copy);
   }
-
-  // Acceptar tot
-  $('#cookie-accept-all')?.addEventListener('click', () => {
-    const prefs = { necessary: true, analytics: true, marketing: false };
-    setCookieConsent(prefs);
-    applyCookiePrefs(prefs);
-    banner.classList.remove('visible');
-  });
-
-  // Rebutjar opcionals
-  $('#cookie-reject')?.addEventListener('click', () => {
-    const prefs = { necessary: true, analytics: false, marketing: false };
-    setCookieConsent(prefs);
-    banner.classList.remove('visible');
-  });
-
-  // Configurar
-  $('#cookie-configure')?.addEventListener('click', () => {
-    if (modal) { modal.classList.add('open'); banner.classList.remove('visible'); }
-  });
-
-  // Tancar modal
-  $('#cookie-modal-close')?.addEventListener('click', () => modal?.classList.remove('open'));
-
-  modal?.addEventListener('click', (e) => {
-    if (e.target === modal) modal.classList.remove('open');
-  });
-
-  // Guardar preferències del modal
-  $('#cookie-save-prefs')?.addEventListener('click', () => {
-    const analytics = !!$('#cookie-toggle-analytics')?.checked;
-    const marketing = !!$('#cookie-toggle-marketing')?.checked;
-    const prefs = { necessary: true, analytics, marketing };
-    setCookieConsent(prefs);
-    applyCookiePrefs(prefs);
-    modal?.classList.remove('open');
-  });
+  const settings = $('#open-cookie-settings');
+  settings?.addEventListener('click', () => openModal(settings));
 }
 
 /* ================================================
@@ -398,7 +448,7 @@ function initContactTracking() {
     if (typeof window.gtag !== 'function') return;
     const link = e.target.closest('a');
     if (!link) return;
-    const name = link.matches('[data-whatsapp]') ? 'contact_whatsapp'
+    const name = link.matches('[data-whatsapp], [href*="wa.me/"]') ? 'contact_whatsapp'
       : (link.getAttribute('href') || '').startsWith('tel:') ? 'contact_phone' : null;
     if (name) window.gtag('event', name, { page_path: location.pathname, transport_type: 'beacon' });
   });

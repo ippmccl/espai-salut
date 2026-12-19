@@ -173,7 +173,7 @@
           <!-- Botó per obrir el panel de preferències -->
           <div style="margin-top: 2rem; padding: 1.5rem; background: var(--color-bg-section); border-radius: var(--radius-lg); text-align: center;">
             <p style="margin-bottom: 1rem;">¿Quieres modificar tus preferencias de cookies?</p>
-            <button id="open-cookie-settings" class="btn btn--secondary" onclick="document.getElementById('cookie-modal').classList.add('open')">Abrir configuración de cookies</button>
+            <button id="open-cookie-settings" class="btn btn--secondary">Abrir configuración de cookies</button>
           </div>
         </div>
       </div>
@@ -181,21 +181,6 @@
   </main>
 
   <footer class="site-footer"><div class="container"><div class="footer-grid"><div class="footer-col"><a href="index.html" class="footer-logo"><img src="../assets/img/icono-espai-salut.png" alt="Logo ESPAI SALUT" width="40" height="40" loading="lazy"><span class="footer-logo__name">ESPAI SALUT</span></a><p>Centro de psicología y neuropsicología en Rubí.</p><div class="footer-colegiado">Colegiada COPC <strong>N.º 27366</strong></div><a href="trabaja-con-nosotros.html" class="footer-treballa">Trabaja con nosotros</a></div><div class="footer-col"><h4>Servicios</h4><ul><li><a href="servicios/neuropsicologia.html">Neuropsicología</a></li><li><a href="servicios/psicologia-adultos.html">Psicología de adultos</a></li><li><a href="servicios/index.html">Todos los servicios</a></li></ul></div><div class="footer-col"><h4>Centro</h4><ul><li><a href="sobre-mi.html">Sobre mí</a></li><li><a href="blog/index.html">Blog</a></li><li><a href="preguntas-frecuentes.html">FAQ</a></li><li><a href="contacto.html">Contacto</a></li></ul></div><div class="footer-col"><h4>Contacto</h4><address style="font-style:normal;"><div class="footer-contact-item"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path fill-rule="evenodd" d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 01-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 006.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 011.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 01-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5z" clip-rule="evenodd"/></svg><a href="tel:+34644467353">644 46 73 53</a></div></address></div></div><div class="footer-bottom"><p class="footer-bottom__text">© 2026 ESPAI SALUT. Todos los derechos reservados.</p><nav class="footer-bottom__links"><a href="aviso-legal.html">Aviso legal</a><a href="politica-privacidad.html">Política de privacidad</a><a href="politica-cookies.html">Política de cookies</a></nav></div></div></footer>
-
-  <!-- Cookie modal (necessari a totes les pàgines que vulguin obrir configuració) -->
-  <div id="cookie-modal" class="cookie-modal" role="dialog" aria-modal="true" aria-label="Configuración de cookies">
-    <div class="cookie-modal__box">
-      <h3>Configuración de cookies</h3>
-      <p style="font-family: var(--font-ui); font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: 1.5rem;">Selecciona qué cookies quieres permitir.</p>
-      <div class="cookie-category"><div class="cookie-category__header"><span class="cookie-category__name">Necesarias</span><label class="toggle"><input type="checkbox" checked disabled><span class="toggle__slider"></span></label></div><p class="cookie-category__desc">Imprescindibles para el funcionamiento de la web.</p></div>
-      <div class="cookie-category"><div class="cookie-category__header"><span class="cookie-category__name">Analíticas</span><label class="toggle"><input type="checkbox" id="cookie-toggle-analytics"><span class="toggle__slider"></span></label></div><p class="cookie-category__desc">Google Analytics 4 (IP anonimizada).</p></div>
-      <div class="cookie-category"><div class="cookie-category__header"><span class="cookie-category__name">Marketing</span><label class="toggle"><input type="checkbox" id="cookie-toggle-marketing"><span class="toggle__slider"></span></label></div><p class="cookie-category__desc">Actualmente no utilizamos cookies de marketing.</p></div>
-      <div style="display:flex; gap:1rem; margin-top:1.5rem; flex-wrap:wrap;">
-        <button id="cookie-save-prefs" class="btn btn--primary">Guardar preferencias</button>
-        <button id="cookie-modal-close" class="btn btn--secondary">Cerrar</button>
-      </div>
-    </div>
-  </div>
 
   <script src="../assets/js/main.js" defer></script>
 </body>

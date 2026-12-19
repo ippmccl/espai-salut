@@ -197,13 +197,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.espaisalutrubi.es/es/servicios/estiu-actiu.html</loc>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/estiu-actiu.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/estiu-actiu.html"/>
-    <lastmod>2026-10-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.espaisalutrubi.es/es/servicios/</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/"/>
@@ -298,13 +291,6 @@
     <loc>https://www.espaisalutrubi.es/servicios/becas-neae.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/becas-neae.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/becas-neae.html"/>
-    <lastmod>2026-10-18</lastmod>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.espaisalutrubi.es/servicios/estiu-actiu.html</loc>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/estiu-actiu.html"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/estiu-actiu.html"/>
     <lastmod>2026-10-18</lastmod>
     <priority>0.7</priority>
   </url>
