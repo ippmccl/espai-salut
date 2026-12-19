@@ -157,12 +157,20 @@
         </nav>
         <h1>Avaluació de TDAH a Rubí</h1>
         <p>A ESPAI SALUT fem avaluacions neuropsicològiques del TDAH a infants, adolescents i adults.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:1.75rem;">
+          <a href="#formulari" class="btn btn--primary btn--lg">Demanar cita</a>
+          <a href="#" class="btn btn--secondary btn--lg" data-whatsapp="Hola, m'agradaria demanar informació sobre l'avaluació de TDAH.">WhatsApp</a>
+        </div>
       </div>
     </section>
 
     <section>
       <div class="container">
         <p style="max-width:70ch;margin:0 auto 2.5rem;">El trastorn per dèficit d'atenció i hiperactivitat (TDAH) és un trastorn del neurodesenvolupament que es caracteritza per un patró persistent d'inatenció, d'hiperactivitat i impulsivitat, o de totes dues. S'inicia en la infància i es pot mantenir en l'edat adulta, amb manifestacions que canvien al llarg de la vida.</p>
+        <div class="grid grid--2" style="margin-bottom:2.5rem;">
+          <img src="assets/img/evaluacion-tdah-infantil.jpg" alt="Avaluació de TDAH infantil a la consulta d'ESPAI SALUT a Rubí" width="1080" height="810" loading="lazy" style="width:100%;height:auto;border-radius:var(--radius-xl);">
+          <img src="assets/img/evaluacion-tdah-adulto.jpg" alt="Avaluació de TDAH en adults a la consulta d'ESPAI SALUT a Rubí" width="1080" height="810" loading="lazy" style="width:100%;height:auto;border-radius:var(--radius-xl);">
+        </div>
         <div class="grid grid--2">
           <div class="highlight-box">
             <h2 style="font-size:1.35rem;margin-bottom:1rem;">Quan està indicada</h2>
@@ -184,7 +192,7 @@
         <div class="process-steps">
           <div class="process-step">
             <h3 style="font-size:1.1rem;">Primera visita</h3>
-            <p>Es recull la informació rellevant i el motiu de consulta. A partir d'aquí es decideix què cal avaluar i amb quines proves.</p>
+            <p>Pot ser presencial a Rubí o per videotrucada. Es recull la informació rellevant i el motiu de consulta. A partir d'aquí es decideix què cal avaluar i amb quines proves.</p>
           </div>
           <div class="process-step">
             <h3 style="font-size:1.1rem;">Avaluació</h3>
@@ -220,9 +228,113 @@
         <h2>Sol·licitar una avaluació</h2>
         <p>Pots trucar o escriure per resoldre dubtes sobre el procés o demanar cita per a la primera visita.</p>
         <div class="cta-banner__actions">
-          <a href="contacto.html" class="btn btn--outline-white btn--lg">Demanar cita</a>
-          <a href="tel:+34644467353" class="btn btn--ghost btn--lg">Trucar ara</a>
+          <a href="#formulari" class="btn btn--outline-white btn--lg">Demanar cita</a>
+          <a href="#" class="btn btn--outline-white btn--lg" data-whatsapp="Hola, m'agradaria demanar informació sobre l'avaluació de TDAH.">WhatsApp</a>
+          <a href="tel:+34644467353" class="btn btn--outline-white btn--lg">Trucar ara</a>
         </div>
+      </div>
+    </section>
+
+    <section id="formulari">
+      <div class="container" style="max-width:860px;">
+            <div id="form-success" class="form-message success" role="alert" style="display:none;">
+              <strong>Missatge enviat correctament!</strong> Et contactarem aviat. Gràcies per confiar en ESPAI SALUT.
+            </div>
+            <div id="form-error" class="form-message error" role="alert" style="display:none;">
+              <strong>Hi ha hagut un error.</strong> Si us plau, torna-ho a intentar o contacta'ns per telèfon al 644 46 73 53.
+            </div>
+
+            <form id="contact-form" class="form" novalidate action="https://docs.google.com/forms/d/e/1FAIpQLSc6ugwKBgv0tNiaA7dALas8Yzvsm8_dxTbx1CpqVLKwwWOH9g/formResponse" method="POST">
+              <!-- Honeypot anti-spam (ocult) -->
+              <div class="form-honeypot" aria-hidden="true">
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div style="display:flex;flex-direction:column;gap:1.25rem;">
+                <div style="display:flex;flex-direction:column;gap:1.25rem;">
+                  <h2 style="margin-bottom: 1.5rem;">Envia'ns un missatge</h2>
+                  <p style="color: var(--color-text-light); margin-bottom: 2rem;">Completa el formulari i et respondrem en menys de 24 hores (en dies laborables). Tots els camps marcats amb * són obligatoris.</p>
+
+                  <div class="form-row form-row--2">
+                    <div class="form-group">
+                      <label class="form-label" for="nom">Nom <span class="required" aria-label="camp obligatori">*</span></label>
+                      <input type="text" id="nom" name="nom" class="form-input" placeholder="El teu nom" required autocomplete="given-name">
+                      <span class="form-error" id="nom-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="cognoms">Cognoms</label>
+                      <input type="text" id="cognoms" name="cognoms" class="form-input" placeholder="Els teus cognoms" autocomplete="family-name">
+                    </div>
+                  </div>
+
+                  <div class="form-row form-row--2">
+                    <div class="form-group">
+                      <label class="form-label" for="email">Correu electrònic <span class="required" aria-label="camp obligatori">*</span></label>
+                      <input type="email" id="email" name="email" class="form-input" placeholder="nom@exemple.com" required autocomplete="email">
+                      <span class="form-error" id="email-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="telefon">Telèfon</label>
+                      <input type="tel" id="telefon" name="telefon" class="form-input" placeholder="644 000 000" autocomplete="tel">
+                      <span class="form-error" id="telefon-error" role="alert"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="motiu">Motiu de la consulta <span class="required" aria-label="camp obligatori">*</span></label>
+                    <select id="motiu" name="motiu" class="form-select" required>
+                      <option value="">Selecciona un motiu</option>
+                      <option value="Neuropsicologia / TDAH / TEA" selected>Neuropsicologia / TDAH / TEA</option>
+                      <option value="Psicologia infanto-juvenil">Psicologia infanto-juvenil (nens i adolescents)</option>
+                      <option value="Psicologia d'adults">Psicologia d'adults (ansietat, depressió, estrès...)</option>
+                      <option value="Teràpia familiar o grupal">Teràpia familiar o grupal</option>
+                      <option value="Gent gran">Atenció psicològica per a gent gran</option>
+                      <option value="Teràpia online">Teràpia online</option>
+                      <option value="Beques NEAE">Avaluació neuropsicològica per a beques NEAE</option>
+                      <option value="Informació general">Informació general</option>
+                      <option value="Altra consulta">Altra consulta</option>
+                    </select>
+                    <span class="form-error" id="motiu-error" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="modalitat">Modalitat preferida</label>
+                    <select id="modalitat" name="modalitat" class="form-select">
+                      <option value="">Indica la teva preferència (opcional)</option>
+                      <option value="Presencial a Rubí">Presencial a Rubí</option>
+                      <option value="Online (videotrucada)">Online (videotrucada)</option>
+                      <option value="Indiferent">Indiferent</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="missatge">Missatge <span class="required" aria-label="camp obligatori">*</span></label>
+                    <textarea id="missatge" name="missatge" class="form-textarea" placeholder="Explica'ns breument el motiu de la teva consulta. Quanta més informació ens donis, millor podrem orientar-te." rows="5" required></textarea>
+                    <span class="form-error" id="missatge-error" role="alert"></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Consentiment RGPD — casella no premarcada, obligatòria -->
+              <div class="form-group">
+                <label class="form-check">
+                  <input type="checkbox" name="consentiment" id="consentiment" required>
+                  <span>He llegit i accepto la <a href="politica-privacidad.html" target="_blank">Política de Privacitat</a>. Consento el tractament de les meves dades personals per a la gestió de la meva consulta, de conformitat amb el Reglament General de Protecció de Dades (RGPD). <em>Camp obligatori.</em></span>
+                </label>
+                <span class="form-error" id="consentiment-error" role="alert"></span>
+              </div>
+
+              <p style="font-family: var(--font-ui); font-size: var(--text-xs); color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem;">
+                D'acord amb el RGPD (UE) 2016/679 i la LOPDGDD (LO 3/2018), les teves dades seran tractades per ESPAI SALUT (María del Carmen Cabello León) per a la gestió de la teva sol·licitud. El formulari s'envia a través de Google Forms (Google Ireland Ltd.), que actua com a encarregat del tractament. Et demanem que no incloguis informació clínica detallada en el missatge. Les teves dades no seran cedides a tercers sense el teu consentiment. Tens dret a accedir, rectificar, suprimir, limitar el tractament, oposar-te al tractament i a la portabilitat de les teves dades. Pots exercir els teus drets enviant un correu a espaisalutrubi@gmail.com.
+              </p>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M3.478 2.405a.75.75 0 00-.926.94l2.432 7.905H13.5a.75.75 0 010 1.5H4.984l-2.432 7.905a.75.75 0 00.926.94 60.519 60.519 0 0018.445-8.986.75.75 0 000-1.218A60.517 60.517 0 003.478 2.405z"/></svg>
+                Enviar missatge
+              </button>
+            </form>
       </div>
     </section>
 
@@ -243,5 +355,7 @@
       </div>
     </div>
   </footer>
-  <div class="whatsapp-float"><span class="whatsapp-float__tooltip" aria-hidden="true">Escriu-nos per WhatsApp</span><a href="#" class="whatsapp-float__btn" data-whatsapp="Hola, m'agradaria demanar informació sobre neuropsicologia a Rubí." aria-label="WhatsApp ESPAI SALUT"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></div>
-  <script src="assets/js/main.js" defer></sc
+  <div class="whatsapp-float"><span class="whatsapp-float__tooltip" aria-hidden="true">Escriu-nos per WhatsApp</span><a href="#" class="whatsapp-float__btn" data-whatsapp="Hola, m'agradaria demanar informació sobre l'avaluació de TDAH." aria-label="WhatsApp ESPAI SALUT"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></div>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

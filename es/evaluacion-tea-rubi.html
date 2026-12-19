@@ -157,12 +157,20 @@
         </nav>
         <h1>Evaluación de TEA en Rubí</h1>
         <p>En ESPAI SALUT realizamos evaluaciones completas de TEA a niños, adolescentes y adultos.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin-top:1.75rem;">
+          <a href="#formulari" class="btn btn--primary btn--lg">Pedir cita</a>
+          <a href="#" class="btn btn--secondary btn--lg" data-whatsapp="Hola, me gustaría pedir información sobre la evaluación de TEA.">WhatsApp</a>
+        </div>
       </div>
     </section>
 
     <section>
       <div class="container">
         <p style="max-width:70ch;margin:0 auto 2.5rem;">El trastorno del espectro autista (TEA) es una condición del neurodesarrollo que afecta a la comunicación y la interacción social, y que se acompaña de patrones de conducta, intereses o respuestas sensoriales característicos. Su presentación varía mucho de una persona a otra y también con la edad.</p>
+        <div class="grid grid--2" style="margin-bottom:2.5rem;">
+          <img src="../assets/img/evaluacion-tea-infantil.jpg" alt="Evaluación de TEA infantil en la consulta de ESPAI SALUT en Rubí" width="1080" height="810" loading="lazy" style="width:100%;height:auto;border-radius:var(--radius-xl);">
+          <img src="../assets/img/evaluacion-tea-adulto.jpg" alt="Evaluación de TEA en adultos en la consulta de ESPAI SALUT en Rubí" width="1080" height="810" loading="lazy" style="width:100%;height:auto;border-radius:var(--radius-xl);">
+        </div>
         <div class="grid grid--2">
           <div class="highlight-box">
             <h2 style="font-size:1.35rem;margin-bottom:1rem;">Cuándo está indicada</h2>
@@ -184,7 +192,7 @@
         <div class="process-steps">
           <div class="process-step">
             <h3 style="font-size:1.1rem;">Primera visita</h3>
-            <p>Se recoge la información relevante y el motivo de consulta. A partir de ahí se decide qué evaluar y con qué pruebas.</p>
+            <p>Puede ser presencial en Rubí o por videollamada. Se recoge la información relevante y el motivo de consulta. A partir de ahí se decide qué evaluar y con qué pruebas.</p>
           </div>
           <div class="process-step">
             <h3 style="font-size:1.1rem;">Evaluación</h3>
@@ -220,9 +228,113 @@
         <h2>Solicitar una evaluación</h2>
         <p>Puedes llamar o escribir para resolver dudas sobre el proceso o pedir cita para la primera visita.</p>
         <div class="cta-banner__actions">
-          <a href="contacto.html" class="btn btn--outline-white btn--lg">Pedir cita</a>
-          <a href="tel:+34644467353" class="btn btn--ghost btn--lg">Llamar ahora</a>
+          <a href="#formulari" class="btn btn--outline-white btn--lg">Pedir cita</a>
+          <a href="#" class="btn btn--outline-white btn--lg" data-whatsapp="Hola, me gustaría pedir información sobre la evaluación de TEA.">WhatsApp</a>
+          <a href="tel:+34644467353" class="btn btn--outline-white btn--lg">Llamar ahora</a>
         </div>
+      </div>
+    </section>
+
+    <section id="formulari">
+      <div class="container" style="max-width:860px;">
+            <div id="form-success" class="form-message success" role="alert" style="display:none;">
+              <strong>¡Mensaje enviado correctamente!</strong> Te contactaremos pronto. Gracias por confiar en ESPAI SALUT.
+            </div>
+            <div id="form-error" class="form-message error" role="alert" style="display:none;">
+              <strong>Se ha producido un error.</strong> Por favor, vuelve a intentarlo o contáctanos por teléfono al 644 46 73 53.
+            </div>
+
+            <form id="contact-form" class="form" novalidate action="https://docs.google.com/forms/d/e/1FAIpQLSc6ugwKBgv0tNiaA7dALas8Yzvsm8_dxTbx1CpqVLKwwWOH9g/formResponse" method="POST">
+              <!-- Honeypot anti-spam (ocult) -->
+              <div class="form-honeypot" aria-hidden="true">
+                <input type="text" name="_honey" tabindex="-1" autocomplete="off">
+              </div>
+
+              <div style="display:flex;flex-direction:column;gap:1.25rem;">
+                <div style="display:flex;flex-direction:column;gap:1.25rem;">
+                  <h2 style="margin-bottom: 1.5rem;">Envíanos un mensaje</h2>
+                  <p style="color: var(--color-text-light); margin-bottom: 2rem;">Rellena el formulario y te responderemos en menos de 24 horas (en días laborables). Todos los campos marcados con * son obligatorios.</p>
+
+                  <div class="form-row form-row--2">
+                    <div class="form-group">
+                      <label class="form-label" for="nom">Nombre <span class="required" aria-label="campo obligatorio">*</span></label>
+                      <input type="text" id="nom" name="nom" class="form-input" placeholder="Tu nombre" required autocomplete="given-name">
+                      <span class="form-error" id="nom-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="cognoms">Apellidos</label>
+                      <input type="text" id="cognoms" name="cognoms" class="form-input" placeholder="Tus apellidos" autocomplete="family-name">
+                    </div>
+                  </div>
+
+                  <div class="form-row form-row--2">
+                    <div class="form-group">
+                      <label class="form-label" for="email">Correo electrónico <span class="required" aria-label="campo obligatorio">*</span></label>
+                      <input type="email" id="email" name="email" class="form-input" placeholder="nombre@ejemplo.com" required autocomplete="email">
+                      <span class="form-error" id="email-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="telefon">Teléfono</label>
+                      <input type="tel" id="telefon" name="telefon" class="form-input" placeholder="644 000 000" autocomplete="tel">
+                      <span class="form-error" id="telefon-error" role="alert"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="motiu">Motivo de la consulta <span class="required" aria-label="campo obligatorio">*</span></label>
+                    <select id="motiu" name="motiu" class="form-select" required>
+                      <option value="">Selecciona un motivo</option>
+                      <option value="Neuropsicología / TDAH / TEA" selected>Neuropsicología / TDAH / TEA</option>
+                      <option value="Psicología infantojuvenil">Psicología infantojuvenil (niños y adolescentes)</option>
+                      <option value="Psicología de adultos">Psicología de adultos (ansiedad, depresión, estrés...)</option>
+                      <option value="Terapia familiar o grupal">Terapia familiar o grupal</option>
+                      <option value="Personas mayores">Atención psicológica para personas mayores</option>
+                      <option value="Terapia online">Terapia online</option>
+                      <option value="Becas NEAE">Evaluación neuropsicológica para becas NEAE</option>
+                      <option value="Información general">Información general</option>
+                      <option value="Otra consulta">Otra consulta</option>
+                    </select>
+                    <span class="form-error" id="motiu-error" role="alert"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="modalitat">Modalidad preferida</label>
+                    <select id="modalitat" name="modalitat" class="form-select">
+                      <option value="">Indica tu preferencia (opcional)</option>
+                      <option value="Presencial en Rubí">Presencial en Rubí</option>
+                      <option value="Online (videollamada)">Online (videollamada)</option>
+                      <option value="Indiferente">Indiferente</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="missatge">Mensaje <span class="required" aria-label="campo obligatorio">*</span></label>
+                    <textarea id="missatge" name="missatge" class="form-textarea" placeholder="Explícanos brevemente el motivo de tu consulta. Cuanta más información nos des, mejor podremos orientarte." rows="5" required></textarea>
+                    <span class="form-error" id="missatge-error" role="alert"></span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Consentiment RGPD — casella no premarcada, obligatòria -->
+              <div class="form-group">
+                <label class="form-check">
+                  <input type="checkbox" name="consentiment" id="consentiment" required>
+                  <span>He leído y acepto la <a href="politica-privacidad.html" target="_blank">Política de Privacidad</a>. Consiento el tratamiento de mis datos personales para la gestión de mi consulta, de conformidad con el Reglamento General de Protección de Datos (RGPD). <em>Campo obligatorio.</em></span>
+                </label>
+                <span class="form-error" id="consentiment-error" role="alert"></span>
+              </div>
+
+              <p style="font-family: var(--font-ui); font-size: var(--text-xs); color: var(--color-text-muted); line-height: 1.6; margin-bottom: 1.5rem;">
+                De acuerdo con el RGPD (UE) 2016/679 y la LOPDGDD (LO 3/2018), tus datos serán tratados por ESPAI SALUT (María del Carmen Cabello León) para la gestión de tu solicitud. El formulario se envía a través de Google Forms (Google Ireland Ltd.), que actúa como encargado del tratamiento. Te pedimos que no incluyas información clínica detallada en el mensaje. Tus datos no se cederán a terceros sin tu consentimiento. Tienes derecho a acceder, rectificar, suprimir, limitar el tratamiento, oponerte al tratamiento y a la portabilidad de tus datos. Puedes ejercer tus derechos enviando un correo a espaisalutrubi@gmail.com.
+              </p>
+
+              <button type="submit" class="btn btn--primary btn--lg btn--full">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true"><path d="M3.478 2.405a.75.75 0 00-.926.94l2.432 7.905H13.5a.75.75 0 010 1.5H4.984l-2.432 7.905a.75.75 0 00.926.94 60.519 60.519 0 0018.445-8.986.75.75 0 000-1.218A60.517 60.517 0 003.478 2.405z"/></svg>
+                Enviar mensaje
+              </button>
+            </form>
       </div>
     </section>
 
@@ -243,5 +355,7 @@
       </div>
     </div>
   </footer>
-  <div class="whatsapp-float"><span class="whatsapp-float__tooltip" aria-hidden="true">Escríbenos por WhatsApp</span><a href="#" class="whatsapp-float__btn" data-whatsapp="Hola, me gustaría pedir información sobre neuropsicología en Rubí." aria-label="WhatsApp ESPAI SALUT"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></div>
-  <script src="../assets/js/main.js" defer></sc
+  <div class="whatsapp-float"><span class="whatsapp-float__tooltip" aria-hidden="true">Escríbenos por WhatsApp</span><a href="#" class="whatsapp-float__btn" data-whatsapp="Hola, me gustaría pedir información sobre la evaluación de TEA." aria-label="WhatsApp ESPAI SALUT"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></div>
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
