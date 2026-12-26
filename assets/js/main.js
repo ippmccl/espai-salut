@@ -343,7 +343,7 @@ function buildCookieUI() {
   <div id="cookie-banner" class="cookie-banner" role="region" aria-label="${L('Avís de cookies', 'Aviso de cookies')}" style="visibility:hidden">
     <div class="cookie-banner__inner">
       <div class="cookie-banner__text">
-        <p>${L('Fem servir cookies pròpies i de tercers per millorar la teva experiència i per a finalitats analítiques, sempre amb el teu consentiment. Pots acceptar-les totes, rebutjar les opcionals o configurar les teves preferències.', 'Utilizamos cookies propias y de terceros para mejorar tu experiencia y con fines analíticos, siempre con tu consentimiento. Puedes aceptarlas todas, rechazar las opcionales o configurar tus preferencias.')} <a href="${policy}">Política de cookies</a></p>
+        <p>${L('Faig servir cookies pròpies i de tercers per millorar la teva experiència i per a finalitats analítiques, sempre amb el teu consentiment. Pots acceptar-les totes, rebutjar les opcionals o configurar les teves preferències.', 'Utilizo cookies propias y de terceros para mejorar tu experiencia y con fines analíticos, siempre con tu consentimiento. Puedes aceptarlas todas, rechazar las opcionales o configurar tus preferencias.')} <a href="${policy}">Política de cookies</a></p>
       </div>
       <div class="cookie-banner__actions">
         <button type="button" id="cookie-accept-all" class="btn btn--primary">${L('Acceptar totes', 'Aceptar todas')}</button>
@@ -356,7 +356,7 @@ function buildCookieUI() {
     <div class="cookie-modal__box">
       <h3 id="cookie-modal-title">${L('Configuració de cookies', 'Configuración de cookies')}</h3>${
         category(L('Cookies necessàries', 'Cookies necesarias'), L('Imprescindibles per al funcionament bàsic del lloc web. No es poden desactivar.', 'Imprescindibles para el funcionamiento básico del sitio web. No se pueden desactivar.'), 'checked disabled')}${
-        category(L('Cookies analítiques', 'Cookies analíticas'), L('Ens ajuden a entendre com interactues amb el lloc web (Google Analytics amb IP anonimitzada).', 'Nos ayudan a entender cómo interactúas con el sitio web (Google Analytics con IP anonimizada).'), 'id="cookie-toggle-analytics"')}
+        category(L('Cookies analítiques', 'Cookies analíticas'), L('M\'ajuden a entendre com interactues amb el lloc web (Google Analytics amb IP anonimitzada).', 'Me ayudan a entender cómo interactúas con el sitio web (Google Analytics con IP anonimizada).'), 'id="cookie-toggle-analytics"')}
       <div style="display:flex; gap:1rem; margin-top:1.5rem; flex-wrap:wrap;">
         <button type="button" id="cookie-save-prefs" class="btn btn--primary">${L('Guardar preferències', 'Guardar preferencias')}</button>
         <button type="button" id="cookie-modal-close" class="btn btn--secondary">${L('Tancar', 'Cerrar')}</button>
