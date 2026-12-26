@@ -4440,3 +4440,12 @@ input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(var(--col
   .site-nav--curt + .header-cta { margin-left: .5rem; gap: .5rem; }
   .logo-text__sub { font-size: .75rem; }
 }
+
+/* Pàgina de Grups: lletra més gran i foto */
+.grups-text p, .grups-text li { font-size: clamp(1.375rem, 1.8vw, 1.5rem); line-height: 1.6; }
+.grups-text h2 { font-size: clamp(1.625rem, 2.6vw, 2rem); margin-top: 2.5rem; }
+.grups-foto { margin: 2rem 0; }
+.grups-foto img { width: 100%; height: auto; border-radius: var(--radius-xl, 20px); }
+.grups-foto figcaption { margin-top: .5rem; font-size: 1rem; color: var(--color-text-light); }
+.page-hero:has(+ .section .grups-text) h1 { text-wrap: balance; }
+.page-hero:has(+ .section .grups-text) p { font-size: 1.5rem; }
