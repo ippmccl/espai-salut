@@ -17,22 +17,64 @@
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../assets/img/favicon-192.png" sizes="192x192">
   <link rel="apple-touch-icon" href="../assets/img/favicon-192.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/styles.css">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "TDAH en adults: quan s'identifica tard",
-    "author": { "@type": "Person", "name": "María del Carmen Cabello León", "credential": "Psicòloga General Sanitària COPC 27366" },
-    "publisher": { "@type": "Organization", "name": "ESPAI SALUT", "url": "https://www.espaisalutrubi.es" },
-    "datePublished": "2026-05-01",
-    "inLanguage": "ca",
-    "url": "https://www.espaisalutrubi.es/blog/tdah-adult"
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "TDAH en adults: quan s'identifica tard",
+  "author": {
+    "@type": "Person",
+    "name": "María del Carmen Cabello León",
+    "@id": "https://www.espaisalutrubi.es/#psychologist",
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "Col·legiada",
+      "identifier": "COPC 27366",
+      "recognizedBy": {
+        "@type": "Organization",
+        "name": "Col·legi Oficial de Psicologia de Catalunya (COPC)",
+        "url": "https://www.copc.cat"
+      }
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ESPAI SALUT",
+    "url": "https://www.espaisalutrubi.es",
+    "@id": "https://www.espaisalutrubi.es/#organization"
+  },
+  "datePublished": "2026-05-01",
+  "inLanguage": "ca",
+  "url": "https://www.espaisalutrubi.es/blog/tdah-adult.html"
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inici",
+      "item": "https://www.espaisalutrubi.es/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://www.espaisalutrubi.es/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "TDAH en adults: quan s'identifica tard",
+      "item": "https://www.espaisalutrubi.es/blog/tdah-adult.html"
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <a href="#main" class="skip-link">Saltar al contingut principal</a>
@@ -41,7 +83,7 @@
     <div class="container">
       <div class="header-inner">
         <!-- Logo -->
-        <a href="../index.html" class="site-logo" aria-label="ESPAI SALUT - Pàgina d'inici">
+        <a href="../" class="site-logo" aria-label="ESPAI SALUT - Pàgina d'inici">
           <img src="../assets/img/icono-espai-salut.png" alt="Logo ESPAI SALUT" width="44" height="44" loading="eager">
           <div class="logo-text">
             <span class="logo-text__name">ESPAI SALUT RUBÍ</span>
@@ -51,7 +93,7 @@
 
         <!-- Nav principal -->
         <nav class="site-nav site-nav--curt" aria-label="Navegació principal">
-          <a href="../index.html" class="nav-link">Inici</a>
+          <a href="../" class="nav-link">Inici</a>
           <div class="nav-dropdown">
             <button class="nav-dropdown__trigger" aria-haspopup="true" aria-expanded="false">
               Serveis
@@ -60,14 +102,14 @@
             <div class="nav-dropdown__menu" role="menu">
               <a href="../servicios/psicologia-adultos.html" role="menuitem">Psicologia d'adults</a>
               <a href="../servicios/tercera-edad.html" role="menuitem">Gent gran</a>
-              <a href="../servicios/neuropsicologia.html" role="menuitem">Neuropsicologia</a>
+              <a href="../neuropsicologia-rubi.html" role="menuitem">Neuropsicologia</a>
               <a href="../avaluacio-tea-rubi.html" role="menuitem">Avaluació de TEA</a>
               <a href="../avaluacio-tdah-rubi.html" role="menuitem">Avaluació de TDAH</a>
               <a href="../servicios/terapia-familiar.html" role="menuitem">Teràpia familiar i grupal</a>
               <a href="../servicios/psicologia-infanto-juvenil.html" role="menuitem">Psicologia infanto-juvenil</a>
             </div>
           </div>
-          <a href="index.html" class="nav-link active">Blog</a>
+          <a href="./" class="nav-link active">Blog</a>
           <a href="../contacto.html" class="nav-link">Contacte</a>
         </nav>
 
@@ -89,18 +131,18 @@
 
   <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menú de navegació">
     <nav class="mobile-nav" aria-label="Navegació mòbil">
-      <a href="../index.html">Inici</a>
-      <a href="../servicios/index.html">Tots els serveis</a>
+      <a href="../">Inici</a>
+      <a href="../servicios/">Tots els serveis</a>
       <div class="mobile-nav__sub">
         <a href="../servicios/psicologia-adultos.html">Psicologia d'adults</a>
         <a href="../servicios/tercera-edad.html">Gent gran</a>
-        <a href="../servicios/neuropsicologia.html">Neuropsicologia</a>
+        <a href="../neuropsicologia-rubi.html">Neuropsicologia</a>
         <a href="../avaluacio-tea-rubi.html">Avaluació de TEA</a>
         <a href="../avaluacio-tdah-rubi.html">Avaluació de TDAH</a>
         <a href="../servicios/terapia-familiar.html">Teràpia familiar</a>
         <a href="../servicios/psicologia-infanto-juvenil.html">Psicologia infanto-juvenil</a>
       </div>
-      <a href="index.html">Blog</a>
+      <a href="./">Blog</a>
       <a href="../contacto.html">Contacte</a>
     </nav>
     <div class="mobile-lang"><a href="../es/blog/tdah-adultos.html" hreflang="es" lang="es">Castellano</a></div>
@@ -167,27 +209,27 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col footer-col--brand">
-          <a href="../index.html" class="site-logo site-logo--footer">
+          <a href="../" class="site-logo site-logo--footer">
             <img src="../assets/img/icono-espai-salut.png" alt="Logo ESPAI SALUT" width="40" height="40" loading="lazy">
             <div class="logo-text"><span class="logo-text__name">ESPAI SALUT RUBÍ</span><span class="logo-text__tagline">Psicologia · Neuropsicologia</span></div>
           </a>
-          <p class="footer-tagline">Centre de recursos i acompanyament psicològic a Rubí (Barcelona).</p>
+          <p class="footer-tagline"><a href="../psicologia-rubi.html" style="color:inherit;text-decoration:underline">Centre de recursos i acompanyament psicològic a Rubí</a> (Barcelona).</p>
           <a href="../treballa-amb-nosaltres.html" class="footer-treballa">Treballa amb nosaltres</a>
         </div>
         <div class="footer-col">
           <h4>Serveis</h4>
           <ul>
-            <li><a href="../servicios/neuropsicologia.html">Neuropsicologia</a></li>
+            <li><a href="../neuropsicologia-rubi.html">Neuropsicologia</a></li>
             <li><a href="../servicios/psicologia-infanto-juvenil.html">Psicologia infanto-juvenil</a></li>
             <li><a href="../servicios/psicologia-adultos.html">Psicologia d'adults</a></li>
-            <li><a href="../servicios/index.html">Tots els serveis</a></li>
+            <li><a href="../servicios/">Tots els serveis</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Centre</h4>
           <ul>
             <li><a href="../sobre-mi.html">Sobre mi</a></li>
-            <li><a href="index.html">Blog</a></li>
+            <li><a href="./">Blog</a></li>
             <li><a href="../faq.html">FAQ</a></li>
             <li><a href="../contacto.html">Contacte</a></li>
           </ul>

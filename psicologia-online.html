@@ -26,9 +26,6 @@
   <meta name="twitter:title" content="Psicologia Online | ESPAI SALUT">
   <meta name="twitter:description" content="Teràpia psicològica online amb psicòloga sanitària col·legiada. Sessions per videotrucada.">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
 
   <!-- JSON-LD Schema -->
@@ -37,34 +34,41 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "MedicalTherapy",
-      "@id": "https://www.espaisalutrubi.es/psicologia-online#therapy",
+      "@type": "Service",
+      "@id": "https://www.espaisalutrubi.es/psicologia-online.html#therapy",
       "name": "Psicologia Online",
       "alternateName": "Teràpia Psicològica per Videotrucada",
       "description": "Sessions de psicologia i teràpia psicològica per videotrucada amb psicòloga sanitària col·legiada. Efectiva, segura i flexible.",
-      "url": "https://www.espaisalutrubi.es/psicologia-online",
+      "url": "https://www.espaisalutrubi.es/psicologia-online.html",
       "availableChannel": {
         "@type": "ServiceChannel",
         "serviceType": "Online",
-        "serviceUrl": "https://www.espaisalutrubi.es/contacto"
+        "serviceUrl": "https://www.espaisalutrubi.es/contacto.html"
       },
       "provider": {
-        "@type": "Psychologist",
-        "@id": "https://www.espaisalutrubi.es/sobre-mi#person",
+        "@type": "Person",
+        "@id": "https://www.espaisalutrubi.es/#psychologist",
         "name": "María del Carmen Cabello León",
-        "credential": "Psicòloga General Sanitària, COPC 27366"
+        "hasCredential": {
+          "@type": "EducationalOccupationalCredential",
+          "credentialCategory": "Col·legiada",
+          "identifier": "COPC 27366",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Col·legi Oficial de Psicologia de Catalunya (COPC)",
+            "url": "https://www.copc.cat"
+          }
+        }
       },
-      "medicineSystem": "https://schema.org/WesternConventional",
-      "recognizingAuthority": {
-        "@type": "Organization",
-        "name": "Col·legi Oficial de Psicologia de Catalunya",
-        "url": "https://www.copc.cat"
+      "areaServed": {
+        "@type": "Country",
+        "name": "Espanya"
       }
     },
     {
       "@type": "WebPage",
-      "@id": "https://www.espaisalutrubi.es/psicologia-online#webpage",
-      "url": "https://www.espaisalutrubi.es/psicologia-online",
+      "@id": "https://www.espaisalutrubi.es/psicologia-online.html#webpage",
+      "url": "https://www.espaisalutrubi.es/psicologia-online.html",
       "name": "Psicologia Online | Teràpia Psicològica a Distància | ESPAI SALUT",
       "description": "Teràpia psicològica online amb psicòloga sanitària col·legiada. Sessions per videotrucada, confidencials i flexibles.",
       "inLanguage": "ca",
@@ -81,7 +85,7 @@
             "@type": "ListItem",
             "position": 2,
             "name": "Psicologia Online",
-            "item": "https://www.espaisalutrubi.es/psicologia-online"
+            "item": "https://www.espaisalutrubi.es/psicologia-online.html"
           }
         ]
       }
@@ -96,7 +100,7 @@
     <div class="container">
       <div class="header-inner">
         <!-- Logo -->
-        <a href="index.html" class="site-logo" aria-label="ESPAI SALUT - Pàgina d'inici">
+        <a href="./" class="site-logo" aria-label="ESPAI SALUT - Pàgina d'inici">
           <img src="assets/img/icono-espai-salut.png" alt="Logo ESPAI SALUT" width="44" height="44" loading="eager">
           <div class="logo-text">
             <span class="logo-text__name">ESPAI SALUT RUBÍ</span>
@@ -106,7 +110,7 @@
 
         <!-- Nav principal -->
         <nav class="site-nav site-nav--curt" aria-label="Navegació principal">
-          <a href="index.html" class="nav-link">Inici</a>
+          <a href="./" class="nav-link">Inici</a>
           <div class="nav-dropdown">
             <button class="nav-dropdown__trigger" aria-haspopup="true" aria-expanded="false">
               Serveis
@@ -115,14 +119,14 @@
             <div class="nav-dropdown__menu" role="menu">
               <a href="servicios/psicologia-adultos.html" role="menuitem">Psicologia d'adults</a>
               <a href="servicios/tercera-edad.html" role="menuitem">Gent gran</a>
-              <a href="servicios/neuropsicologia.html" role="menuitem">Neuropsicologia</a>
+              <a href="neuropsicologia-rubi.html" role="menuitem">Neuropsicologia</a>
               <a href="avaluacio-tea-rubi.html" role="menuitem">Avaluació de TEA</a>
               <a href="avaluacio-tdah-rubi.html" role="menuitem">Avaluació de TDAH</a>
               <a href="servicios/terapia-familiar.html" role="menuitem">Teràpia familiar i grupal</a>
               <a href="servicios/psicologia-infanto-juvenil.html" role="menuitem">Psicologia infanto-juvenil</a>
             </div>
           </div>
-          <a href="blog/index.html" class="nav-link">Blog</a>
+          <a href="blog/" class="nav-link">Blog</a>
           <a href="contacto.html" class="nav-link">Contacte</a>
         </nav>
 
@@ -143,18 +147,18 @@
   </header>
   <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menú de navegació">
     <nav class="mobile-nav" aria-label="Navegació mòbil">
-      <a href="index.html">Inici</a>
-      <a href="servicios/index.html">Tots els serveis</a>
+      <a href="./">Inici</a>
+      <a href="servicios/">Tots els serveis</a>
       <div class="mobile-nav__sub">
         <a href="servicios/psicologia-adultos.html">Psicologia d'adults</a>
         <a href="servicios/tercera-edad.html">Gent gran</a>
-        <a href="servicios/neuropsicologia.html">Neuropsicologia</a>
+        <a href="neuropsicologia-rubi.html">Neuropsicologia</a>
         <a href="avaluacio-tea-rubi.html">Avaluació de TEA</a>
         <a href="avaluacio-tdah-rubi.html">Avaluació de TDAH</a>
         <a href="servicios/terapia-familiar.html">Teràpia familiar</a>
         <a href="servicios/psicologia-infanto-juvenil.html">Psicologia infanto-juvenil</a>
       </div>
-      <a href="blog/index.html">Blog</a>
+      <a href="blog/">Blog</a>
       <a href="contacto.html">Contacte</a>
     </nav>
     <div class="mobile-lang"><a href="es/psicologia-online.html" hreflang="es" lang="es">Castellano</a></div>
@@ -169,7 +173,7 @@
     <section class="page-hero">
       <div class="container">
         <nav class="breadcrumb" aria-label="Ruta">
-          <a href="index.html">Inici</a>
+          <a href="./">Inici</a>
           <span class="breadcrumb__sep">›</span>
           <span class="breadcrumb__current">Psicologia online</span>
         </nav>
@@ -193,7 +197,7 @@
             <p>A ESPAI SALUT treballem amb les mateixes tècniques i el mateix rigor professional en sessió presencial i online. La diferència és la comoditat: tu tries des d'on et connectes.</p>
           </div>
           <div class="content-grid__image">
-            <img src="assets/img/sobre-mi.jpg" alt="Mª Carmen Cabello, psicòloga online col·legiada COPC 27366" loading="lazy" width="500" height="400" style="border-radius: var(--radius-lg); width: 100%; height: auto; object-fit: cover;">
+            <img src="assets/img/sobre-mi.webp" alt="Mª Carmen Cabello, psicòloga online col·legiada COPC 27366" loading="lazy" width="500" height="400" style="border-radius: var(--radius-lg); width: 100%; height: auto; object-fit: cover;">
           </div>
         </div>
       </div>
@@ -281,7 +285,7 @@
     <!-- Com funciona -->
     <section class="section section--bg">
       <div class="container">
-        <h2 class="section-title">Com és una sessió online?</h2>
+        <h2 class="section-title"><a href="servicios/terapia-online.html" style="color:inherit">Com és una sessió online?</a></h2>
         <p class="section-subtitle">Simple, segur i igual que en presencial. En 4 passos:</p>
         <div class="process-steps" style="margin-top: 3rem;">
           <div class="process-step">
@@ -338,7 +342,7 @@
       <div class="container">
         <div class="about-bio">
           <div class="about-bio__image">
-            <img src="assets/img/sobre-mi.jpg" alt="Mª Carmen Cabello León, psicòloga online" loading="lazy" width="400" height="500">
+            <img src="assets/img/sobre-mi.webp" alt="Mª Carmen Cabello León, psicòloga online" loading="lazy" width="400" height="500">
           </div>
           <div class="about-bio__content">
             <span class="badge">Psicòloga col·legiada COPC 27366</span>
@@ -377,18 +381,18 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <a href="index.html" class="footer-logo"><img src="assets/img/icono-espai-salut.png" alt="Logo ESPAI SALUT" width="40" height="40" loading="lazy"><span class="footer-logo__name">ESPAI SALUT</span></a>
-          <p>Centre de psicologia i neuropsicologia a Rubí. Teràpia presencial i online.</p>
+          <a href="./" class="footer-logo"><img src="assets/img/icono-espai-salut.png" alt="Logo ESPAI SALUT" width="40" height="40" loading="lazy"><span class="footer-logo__name">ESPAI SALUT</span></a>
+          <p><a href="psicologia-rubi.html" style="color:inherit;text-decoration:underline">Centre de psicologia i neuropsicologia a Rubí</a>. Teràpia presencial i online.</p>
           <div class="footer-colegiado">Col·legiada COPC <strong>Nº 27366</strong></div>
           <a href="treballa-amb-nosaltres.html" class="footer-treballa">Treballa amb nosaltres</a>
         </div>
         <div class="footer-col">
           <h4>Serveis</h4>
           <ul>
-            <li><a href="servicios/neuropsicologia.html">Neuropsicologia</a></li>
+            <li><a href="neuropsicologia-rubi.html">Neuropsicologia</a></li>
             <li><a href="servicios/psicologia-adultos.html">Psicologia d'adults</a></li>
             <li><a href="servicios/psicologia-infanto-juvenil.html">Psicologia infanto-juvenil</a></li>
-            <li><a href="servicios/index.html">Tots els serveis</a></li>
+            <li><a href="servicios/">Tots els serveis</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -397,7 +401,7 @@
             <li><a href="sobre-mi.html">Sobre mi</a></li>
             <li><a href="psicologia-rubi.html">Psicologia a Rubí</a></li>
             <li><a href="neuropsicologia-rubi.html">Neuropsicologia a Rubí</a></li>
-            <li><a href="blog/index.html">Blog</a></li>
+            <li><a href="blog/">Blog</a></li>
             <li><a href="faq.html">Preguntes freqüents</a></li>
           </ul>
         </div>

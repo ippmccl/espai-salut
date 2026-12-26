@@ -34,9 +34,6 @@
   <link rel="apple-touch-icon" href="assets/img/favicon-192.png">
 
   <!-- ===== FONTS ===== -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
   <!-- ===== STYLES ===== -->
   <link rel="stylesheet" href="assets/css/styles.css">
@@ -49,8 +46,7 @@
     {
       "@type": [
         "LocalBusiness",
-        "MedicalBusiness",
-        "Psychologist"
+        "MedicalBusiness"
       ],
       "@id": "https://www.espaisalutrubi.es/#organization",
       "name": "ESPAI SALUT Centre de recursos i acompanyament psicològic",
@@ -71,20 +67,13 @@
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 41.4927,
-        "longitude": 2.0328
+        "latitude": 41.49036,
+        "longitude": 2.03227
       },
       "sameAs": [
         "https://www.instagram.com/espaisalutrubi/",
         "https://www.tiktok.com/@espaisalutrubi"
       ],
-      "medicalSpecialty": [
-        "Neuropsychology",
-        "Psychology"
-      ],
-      "priceRange": "€€",
-      "currenciesAccepted": "EUR",
-      "paymentAccepted": "Cash, Bank transfer",
       "areaServed": [
         {
           "@type": "City",
@@ -271,16 +260,10 @@
           "name": "España"
         }
       ],
-      "availableLanguage": [
-        "ca",
-        "es"
-      ],
-      "isAcceptingNewPatients": true,
       "founder": {
         "@id": "https://www.espaisalutrubi.es/#psychologist"
       },
       "hasMap": "https://www.google.com/maps/search/?api=1&query=ESPAI+SALUT+Baixada+de+Sant+Joan+18+Rub%C3%AD",
-      "keywords": "psicòloga Rubí, psicòleg Rubí, psicologia Rubí, neuropsicologia Rubí, teràpia online, psicòloga online, avaluació TEA Rubí, avaluació TDAH Rubí, diagnòstic TEA adults, diagnòstic TDAH adults, avaluació neuropsicològica Vallès Occidental, avaluació TEA Baix Llobregat, avaluació TDAH Sant Cugat, avaluació TEA Terrassa, avaluació TDAH Sabadell, psicòloga Sant Cugat, psicòloga Castellbisbal, psicòloga Martorell, psicòloga Sant Andreu de la Barca, psicòloga Terrassa, psicòloga Sabadell, psicòloga Vallès Occidental, psicòloga Baix Llobregat, psicòloga Barcelona, psicòleg adults Rubí, psicòloga online",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Avaluacions i orientació diagnòstica",
@@ -311,7 +294,8 @@
                   "@type": "Place",
                   "name": "ESPAI SALUT Rubí"
                 }
-              }
+              },
+              "@id": "https://www.espaisalutrubi.es/neuropsicologia-rubi.html#service"
             }
           },
           {
@@ -340,7 +324,8 @@
                   "@type": "Place",
                   "name": "ESPAI SALUT Rubí"
                 }
-              }
+              },
+              "@id": "https://www.espaisalutrubi.es/neuropsicologia-rubi.html#service"
             }
           },
           {
@@ -369,7 +354,8 @@
                   "@type": "Place",
                   "name": "ESPAI SALUT Rubí"
                 }
-              }
+              },
+              "@id": "https://www.espaisalutrubi.es/neuropsicologia-rubi.html#service"
             }
           },
           {
@@ -398,7 +384,8 @@
                   "@type": "Place",
                   "name": "ESPAI SALUT Rubí"
                 }
-              }
+              },
+              "@id": "https://www.espaisalutrubi.es/neuropsicologia-rubi.html#service"
             }
           },
           {
@@ -427,7 +414,8 @@
                   "@type": "Place",
                   "name": "ESPAI SALUT Rubí"
                 }
-              }
+              },
+              "@id": "https://www.espaisalutrubi.es/neuropsicologia-rubi.html#service"
             }
           },
           {
@@ -481,7 +469,11 @@
             }
           }
         ]
-      }
+      },
+      "knowsLanguage": [
+        "ca",
+        "es"
+      ]
     },
     {
       "@type": "Person",
@@ -543,17 +535,14 @@
       "@id": "https://www.espaisalutrubi.es/#website",
       "url": "https://www.espaisalutrubi.es",
       "name": "ESPAI SALUT",
-      "inLanguage": [
-        "ca",
-        "es"
-      ],
+      "inLanguage": "ca",
       "publisher": {
         "@id": "https://www.espaisalutrubi.es/#organization"
       }
     }
   ]
 }
-  </script>
+</script>
 </head>
 
 <body>
@@ -584,20 +573,20 @@
             <div class="nav-dropdown__menu" role="menu">
               <a href="servicios/psicologia-adultos.html" role="menuitem">Psicologia d'adults</a>
               <a href="servicios/tercera-edad.html" role="menuitem">Gent gran</a>
-              <a href="servicios/neuropsicologia.html" role="menuitem">Neuropsicologia</a>
+              <a href="neuropsicologia-rubi.html" role="menuitem">Neuropsicologia</a>
               <a href="avaluacio-tea-rubi.html" role="menuitem">Avaluació de TEA</a>
               <a href="avaluacio-tdah-rubi.html" role="menuitem">Avaluació de TDAH</a>
               <a href="servicios/terapia-familiar.html" role="menuitem">Teràpia familiar i grupal</a>
               <a href="servicios/psicologia-infanto-juvenil.html" role="menuitem">Psicologia infanto-juvenil</a>
             </div>
           </div>
-          <a href="blog/index.html" class="nav-link">Blog</a>
+          <a href="blog/" class="nav-link">Blog</a>
           <a href="contacto.html" class="nav-link">Contacte</a>
         </nav>
 
         <!-- Header CTA -->
         <div class="header-cta">
-          <a class="lang-switch" href="es/index.html" hreflang="es" lang="es" aria-label="Versión en castellano">ES</a>
+          <a class="lang-switch" href="es/" hreflang="es" lang="es" aria-label="Versión en castellano">ES</a>
           <a href="contacto.html" class="btn btn--primary btn--sm">Demanar cita</a>
         </div>
 
@@ -615,20 +604,20 @@
   <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menú de navegació">
     <nav class="mobile-nav" aria-label="Navegació mòbil">
       <a href="/">Inici</a>
-      <a href="servicios/index.html">Tots els serveis</a>
+      <a href="servicios/">Tots els serveis</a>
       <div class="mobile-nav__sub">
         <a href="servicios/psicologia-adultos.html">Psicologia d'adults</a>
         <a href="servicios/tercera-edad.html">Gent gran</a>
-        <a href="servicios/neuropsicologia.html">Neuropsicologia</a>
+        <a href="neuropsicologia-rubi.html">Neuropsicologia</a>
         <a href="avaluacio-tea-rubi.html">Avaluació de TEA</a>
         <a href="avaluacio-tdah-rubi.html">Avaluació de TDAH</a>
         <a href="servicios/terapia-familiar.html">Teràpia familiar</a>
         <a href="servicios/psicologia-infanto-juvenil.html">Psicologia infanto-juvenil</a>
       </div>
-      <a href="blog/index.html">Blog</a>
+      <a href="blog/">Blog</a>
       <a href="contacto.html">Contacte</a>
     </nav>
-    <div class="mobile-lang"><a href="es/index.html" hreflang="es" lang="es">Castellano</a></div>
+    <div class="mobile-lang"><a href="es/" hreflang="es" lang="es">Castellano</a></div>
     <div class="mobile-menu__cta">
       <a href="contacto.html" class="btn btn--primary btn--lg">Demanar cita</a>
       <a href="tel:+34644467353" class="btn btn--secondary btn--lg">Trucar ara</a>
@@ -642,8 +631,8 @@
     <section class="hero-retrat" aria-label="Benvinguda">
       <div class="hero-retrat__media">
         <picture>
-          <img src="assets/img/retrato-espaisalut.jpg"
-               srcset="assets/img/retrato-espaisalut-1280.jpg 1280w, assets/img/retrato-espaisalut.jpg 1933w"
+          <img src="assets/img/retrato-espaisalut.webp"
+               srcset="assets/img/retrato-espaisalut-800.webp 800w, assets/img/retrato-espaisalut-1280.webp 1280w, assets/img/retrato-espaisalut.webp 1933w"
                sizes="100vw" width="1933" height="813"
                alt="Mª Carmen Cabello León, psicòloga i neuropsicòloga, a ESPAI SALUT Rubí" loading="eager" fetchpriority="high" decoding="async">
         </picture>
@@ -719,7 +708,7 @@
         </div>
 
         <div class="text-center" style="margin-top: 3rem;">
-          <a href="servicios/index.html" class="btn btn--secondary btn--lg">Veure tots els serveis</a>
+          <a href="servicios/" class="btn btn--secondary btn--lg">Veure tots els serveis</a>
         </div>
       </div>
     </section>
@@ -731,7 +720,7 @@
         <!-- Fila 1: foto + bio -->
         <div class="two-col two-col--balanced">
           <div class="about-photo" style="max-height:none;">
-            <img src="assets/img/yo.png" alt="María del Carmen Cabello León, Psicòloga General Sanitària i Neuropsicòloga a Rubí" loading="lazy" width="470" height="836" style="width:100%; height:auto; border-radius: var(--radius-xl); display:block;">
+            <img src="assets/img/yo.webp" alt="María del Carmen Cabello León, Psicòloga General Sanitària i Neuropsicòloga a Rubí" loading="lazy" width="470" height="836" style="width:100%; height:auto; border-radius: var(--radius-xl); display:block;">
           </div>
           <div class="about-bio">
             <span class="label">Qui soc</span>
@@ -785,37 +774,37 @@
           <div class="carousel" role="region" aria-label="Galeria d'imatges del centre" aria-roledescription="carousel">
             <div class="carousel__track">
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-3.jpg" alt="Sessió individual a la consulta d'ESPAI SALUT Rubí" width="1400" height="933" loading="eager">
+              <img src="assets/img/espai-salut-fotos/espai-salut-3.webp" alt="Sessió individual a la consulta d'ESPAI SALUT Rubí" width="1400" height="933" loading="eager">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-1.jpg" alt="Sessió de grup a ESPAI SALUT" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-1.webp" alt="Sessió de grup a ESPAI SALUT" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-10.jpg" alt="Consulta de psicologia per a adults a Rubí" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-10.webp" alt="Consulta de psicologia per a adults a Rubí" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-9.jpg" alt="Sala de teràpia familiar i de grup" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-9.webp" alt="Sala de teràpia familiar i de grup" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-5.jpg" alt="Avaluació neuropsicològica amb material manipulatiu" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-5.webp" alt="Avaluació neuropsicològica amb material manipulatiu" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-12.jpg" alt="Teràpia de parella i família a ESPAI SALUT" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-12.webp" alt="Teràpia de parella i família a ESPAI SALUT" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-6.jpg" alt="Espai infantil de la consulta" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-6.webp" alt="Espai infantil de la consulta" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-8.jpg" alt="Entrevista amb família a ESPAI SALUT" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-8.webp" alt="Entrevista amb família a ESPAI SALUT" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-2.jpg" alt="Taller grupal a ESPAI SALUT Rubí" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-2.webp" alt="Taller grupal a ESPAI SALUT Rubí" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-7.jpg" alt="Treball amb nens i nenes a la consulta" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-7.webp" alt="Treball amb nens i nenes a la consulta" width="1400" height="933" loading="lazy">
             </div>
             <div class="carousel__slide">
-              <img src="assets/img/espai-salut-fotos/espai-salut-13.jpg" alt="Centre ESPAI SALUT, Baixada de Sant Joan, Rubí" width="1400" height="933" loading="lazy">
+              <img src="assets/img/espai-salut-fotos/espai-salut-13.webp" alt="Centre ESPAI SALUT, Baixada de Sant Joan, Rubí" width="1400" height="933" loading="lazy">
             </div>
             </div>
             <button class="carousel__btn carousel__btn--prev" type="button" aria-label="Imatge anterior">
@@ -824,7 +813,7 @@
             <button class="carousel__btn carousel__btn--next" type="button" aria-label="Imatge següent">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </button>
-            <div class="carousel__dots" role="tablist" aria-label="Selecciona imatge"></div>
+            <div class="carousel__dots" role="group" aria-label="Selecciona imatge"></div>
           </div>
         </div>
       </div>
@@ -959,11 +948,11 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <a href="index.html" class="footer-logo">
+          <a href="./" class="footer-logo">
             <img src="assets/img/icono-espai-salut.png" alt="Logo ESPAI SALUT" width="40" height="40" loading="lazy">
             <span class="footer-logo__name">ESPAI SALUT</span>
           </a>
-          <p>Centre de recursos i acompanyament psicològic a Rubí. Psicologia i Neuropsicologia per a totes les edats.</p>
+          <p><a href="psicologia-rubi.html" style="color:inherit;text-decoration:underline">Centre de recursos i acompanyament psicològic a Rubí</a>. Psicologia i Neuropsicologia per a totes les edats.</p>
           <div class="footer-colegiado">Col·legiada COPC <strong>Nº 27366</strong></div>
           <a href="treballa-amb-nosaltres.html" class="footer-treballa">Treballa amb nosaltres</a>
           <div class="footer-social">
@@ -978,12 +967,12 @@
         <div class="footer-col">
           <h4>Serveis</h4>
           <ul class="footer-links">
-            <li><a href="servicios/neuropsicologia.html">Neuropsicologia</a></li>
+            <li><a href="neuropsicologia-rubi.html">Neuropsicologia</a></li>
             <li><a href="servicios/psicologia-infanto-juvenil.html">Psicologia infanto-juvenil</a></li>
             <li><a href="servicios/psicologia-adultos.html">Psicologia adults</a></li>
             <li><a href="servicios/terapia-familiar.html">Teràpia familiar i grupal</a></li>
             <li><a href="servicios/tercera-edad.html">Gent gran</a></li>
-            <li><a href="servicios/index.html">Tots els serveis</a></li>
+            <li><a href="servicios/">Tots els serveis</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -991,7 +980,7 @@
           <ul class="footer-links">
             <li><a href="sobre-mi.html">Sobre mi</a></li>
             <li><a href="neuropsicologia-rubi.html">Neuropsicologia a Rubí</a></li>
-            <li><a href="blog/index.html">Blog</a></li>
+            <li><a href="blog/">Blog</a></li>
             <li><a href="faq.html">Preguntes freqüents</a></li>
             <li><a href="contacto.html">Contacte</a></li>
           </ul>
