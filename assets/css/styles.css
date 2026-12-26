@@ -4449,3 +4449,14 @@ input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(var(--col
 .grups-foto figcaption { margin-top: .5rem; font-size: 1rem; color: var(--color-text-light); }
 .page-hero:has(+ .section .grups-text) h1 { text-wrap: balance; }
 .page-hero:has(+ .section .grups-text) p { font-size: 1.5rem; }
+
+.grups-taula { width: 100%; border-collapse: collapse; margin: 2.5rem 0; font-size: clamp(1.25rem, 1.7vw, 1.375rem); line-height: 1.45; }
+.grups-taula th, .grups-taula td { padding: .9rem .75rem; text-align: left; vertical-align: top; border-bottom: 1px solid #e3d9bd; }
+.grups-taula thead th { font-family: var(--font-ui); font-size: 1.125rem; color: var(--color-turq); border-bottom: 2px solid var(--color-turq); }
+.grups-taula tbody th { width: 38%; font-weight: 600; }
+@media (max-width: 640px) {
+  .grups-taula tbody th, .grups-taula tbody td { display: block; width: 100%; padding-inline: 0; }
+  .grups-taula tbody th { border-bottom: 0; padding-bottom: .1rem; }
+  .grups-taula tbody td { padding-top: 0; }
+  .grups-taula thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
