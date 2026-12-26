@@ -172,14 +172,16 @@
             </button>
             <div class="nav-dropdown__menu" role="menu">
               <a href="servicios/psicologia-adultos.html" role="menuitem">Psicología de adultos</a>
-              <a href="servicios/tercera-edad.html" role="menuitem">Personas mayores</a>
               <a href="neuropsicologia-rubi.html" role="menuitem">Neuropsicología</a>
+              <a href="servicios/tercera-edad.html" role="menuitem">Personas mayores</a>
               <a href="evaluacion-tea-rubi.html" role="menuitem">Evaluación de TEA</a>
               <a href="evaluacion-tdah-rubi.html" role="menuitem">Evaluación de TDAH</a>
-              <a href="servicios/terapia-familiar.html" role="menuitem">Terapia familiar y grupal</a>
               <a href="servicios/psicologia-infanto-juvenil.html" role="menuitem">Psicología infantojuvenil</a>
+              <a href="servicios/terapia-familiar.html" role="menuitem">Terapia familiar y grupal</a>
+              <a href="servicios/grupos.html" role="menuitem">Grupos</a>
             </div>
           </div>
+          <a href="sobre-mi.html" class="nav-link">Sobre mí</a>
           <a href="blog/" class="nav-link">Blog</a>
           <a href="contacto.html" class="nav-link">Contacto</a>
         </nav>
@@ -205,13 +207,15 @@
       <a href="servicios/">Todos los servicios</a>
       <div class="mobile-nav__sub">
         <a href="servicios/psicologia-adultos.html">Psicología de adultos</a>
-        <a href="servicios/tercera-edad.html">Personas mayores</a>
         <a href="neuropsicologia-rubi.html">Neuropsicología</a>
+        <a href="servicios/tercera-edad.html">Personas mayores</a>
         <a href="evaluacion-tea-rubi.html">Evaluación de TEA</a>
         <a href="evaluacion-tdah-rubi.html">Evaluación de TDAH</a>
-        <a href="servicios/terapia-familiar.html">Terapia familiar</a>
         <a href="servicios/psicologia-infanto-juvenil.html">Psicología infantojuvenil</a>
+        <a href="servicios/terapia-familiar.html">Terapia familiar</a>
+        <a href="servicios/grupos.html">Grupos</a>
       </div>
+      <a href="sobre-mi.html">Sobre mí</a>
       <a href="blog/">Blog</a>
       <a href="contacto.html">Contacto</a>
     </nav>
@@ -360,15 +364,9 @@
                     <label class="form-label" for="motiu">Motivo de la consulta <span class="required" aria-label="campo obligatorio">*</span></label>
                     <select id="motiu" name="motiu" class="form-select" required>
                       <option value="">Selecciona un motivo</option>
-                      <option value="Neuropsicología / TDAH / TEA" selected>Neuropsicología / TDAH / TEA</option>
-                      <option value="Psicología infantojuvenil">Psicología infantojuvenil (niños y adolescentes)</option>
-                      <option value="Psicología de adultos">Psicología de adultos (ansiedad, depresión, estrés...)</option>
-                      <option value="Terapia familiar o grupal">Terapia familiar o grupal</option>
-                      <option value="Personas mayores">Atención psicológica para personas mayores</option>
-                      <option value="Terapia online">Terapia online</option>
-                      <option value="Becas NEAE">Evaluación neuropsicológica para becas NEAE</option>
-                      <option value="Información general">Información general</option>
-                      <option value="Otra consulta">Otra consulta</option>
+                      <option value="Solicitar cita">Solicitar cita</option>
+                      <option value="Evaluación" selected>Evaluación</option>
+                      <option value="Información">Información</option>
                     </select>
                     <span class="form-error" id="motiu-error" role="alert"></span>
                   </div>
@@ -386,8 +384,9 @@
                 <div>
 
                   <div class="form-group">
-                    <label class="form-label" for="missatge">Mensaje <span class="required" aria-label="campo obligatorio">*</span></label>
-                    <textarea id="missatge" name="missatge" class="form-textarea" placeholder="Explícanos brevemente el motivo de tu consulta. Cuanta más información nos des, mejor podremos orientarte." rows="5" required></textarea>
+                    <label class="form-label" for="missatge">Mensaje</label>
+                    <textarea id="missatge" name="missatge" class="form-textarea" rows="5" aria-describedby="missatge-avis"></textarea>
+                    <p class="form-avis" id="missatge-avis">No incluyas información clínica ni datos de salud en este formulario.</p>
                     <span class="form-error" id="missatge-error" role="alert"></span>
                   </div>
                 </div>

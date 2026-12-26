@@ -4403,3 +4403,40 @@ input:focus, select:focus, textarea:focus { box-shadow: 0 0 0 3px rgba(var(--col
 @media (max-width: 640px) {
   .article-resources { padding: var(--space-5); }
 }
+
+
+/* Contacte: vies de contacte abans del formulari */
+.contact-quick { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.contact-quick .btn { flex: 1 1 180px; width: auto; }
+.contact-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.form-avis { margin: .5rem 0 0; font-size: var(--text-sm); color: var(--color-text-light); }
+.consulta-acces { margin-top: 1rem; }
+.consulta-acces a { text-decoration: underline; }
+.grups-text h2 { font-size: var(--text-2xl); margin: 2rem 0 .75rem; }
+.grups-text ul { list-style: disc; padding-left: 1.4rem; }
+.grups-text .page-hero__actions { margin-top: 2rem; }
+
+/* Mobil: menys buits i avis de cookies compacte */
+@media (max-width: 640px) {
+  :root { --section-py: 2.5rem; }
+  .cookie-banner { padding: .75rem 1rem; }
+  .cookie-banner__inner { gap: .6rem; }
+  .cookie-banner__text { flex-basis: 100%; }
+  .cookie-banner__text p { line-height: 1.35; }
+  .cookie-banner__actions { width: 100%; gap: .5rem; }
+  .cookie-banner__actions .btn { flex: 1 1 40%; padding: .55rem .5rem; min-height: 44px; }
+}
+
+.contact-cards .contact-card__value { font-size: 1rem; }
+.contact-cards .contact-card__value a[target] { text-decoration: underline; }
+.contact-info .map-embed--ask { height: auto; min-height: 0; aspect-ratio: auto; padding: 2rem 1rem; }
+
+/* Menú amb «Sobre mi»: que hi càpiga tot entre 1024 i 1279 px */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .site-header > .container { padding-inline: 1rem; }
+  .site-nav--curt { gap: 0; }
+  .site-nav--curt .nav-link,
+  .site-nav--curt .nav-dropdown__trigger { padding-inline: .5rem; }
+  .site-nav--curt + .header-cta { margin-left: .5rem; gap: .5rem; }
+  .logo-text__sub { font-size: .75rem; }
+}

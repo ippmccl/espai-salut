@@ -232,6 +232,13 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://www.espaisalutrubi.es/es/servicios/grupos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/grupos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/grupos.html"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.espaisalutrubi.es/es/servicios/terapia-online.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/terapia-online.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/terapia-online.html"/>
@@ -326,6 +333,13 @@
     <loc>https://www.espaisalutrubi.es/servicios/terapia-familiar.html</loc>
     <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/terapia-familiar.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/terapia-familiar.html"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.espaisalutrubi.es/servicios/grupos.html</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://www.espaisalutrubi.es/servicios/grupos.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.espaisalutrubi.es/es/servicios/grupos.html"/>
     <lastmod>2026-12-26</lastmod>
     <priority>0.7</priority>
   </url>

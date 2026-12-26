@@ -372,9 +372,10 @@ function initCookieBanner() {
   const toggle = $('#cookie-toggle-analytics');
   let opener = null;
 
-  const waFloat = v => $$('.whatsapp-float').forEach(e => { e.style.visibility = v; });
-  const showBanner = () => { waFloat('hidden'); banner.style.visibility = 'visible'; banner.classList.add('visible'); };
-  const hideBanner = () => { waFloat(''); banner.classList.remove('visible'); banner.style.visibility = 'hidden'; };
+  // El botó de WhatsApp queda per sobre de l'avís, sempre accessible
+  const waFloat = up => $$('.whatsapp-float').forEach(e => { if (up) e.style.setProperty('bottom', (banner.offsetHeight + 12) + 'px', 'important'); else e.style.removeProperty('bottom'); });
+  const showBanner = () => { waFloat(true); banner.style.visibility = 'visible'; banner.classList.add('visible'); };
+  const hideBanner = () => { waFloat(false); banner.classList.remove('visible'); banner.style.visibility = 'hidden'; };
   const openModal = from => {
     opener = from || null;
     toggle.checked = !!getCookieConsent()?.analytics;
